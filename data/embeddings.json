@@ -342,7 +342,7 @@
     "official:factsheet"
   ],
   "text_sha256": [
-    "1d74008947a75321",
+    "5ef01bcc93ad6a99",
     "a7dacb9cd1806ec6",
     "302fda36fdfffe3c",
     "e23cef0a48ae6a52",
@@ -372,13 +372,13 @@
     "7bc1d4cdbe3cdeef",
     "0954262ba85fdc76",
     "da0ac5025ef7111c",
-    "f52b974d64ef78ac",
+    "b899d3079dd58c43",
     "32dfd1e4e518156d",
     "5cd0cf09e58f0e44",
     "0aa8b82050f00e23",
     "4bf97c6bfa1fc63b",
     "517be6938b07793f",
-    "f690eee221f3001d",
+    "f2bc6e584d713e8f",
     "c2da99e90bb26f9b",
     "fe9af8d4185b5601",
     "77f100024fb8c2e7",
@@ -390,7 +390,7 @@
     "e70aed02cc4e0471",
     "d02ba43b78ec6d12",
     "6a18952f587d13fa",
-    "05b4be3a77e7144d",
+    "f3f94c1f63005265",
     "6a665b2958d5b945",
     "6e9eae1a7d3641c4",
     "e241161571a81d72",
@@ -486,7 +486,7 @@
     "7693c771387594d3",
     "3d3ed93a5b24adf5",
     "9711a141f72ee5cb",
-    "fec55dce5fa0ea06",
+    "d83227e061dabcf6",
     "c81b34c0f10c1d4f",
     "3b2d86d04c34d23a",
     "9239573540f47b5f",
@@ -677,6 +677,6 @@
     "30de9606b62de015",
     "a2e3c7aba0c36c69"
   ],
-  "texts_sha256": "5a7a00353e01f58161033e6230ca7144de805925b4e193eb7fd71de9fa2975b8",
-  "built_on": "29 Nov 2026"
+  "texts_sha256": "1d03406937aad38f95704f6312b4884dd0235fd73221627870510ef19d06cfb7",
+  "built_on": "03 Dec 2026"
 }
